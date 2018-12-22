@@ -1,0 +1,2 @@
+Welcome to the Strange-attractors wiki!
+this program is about creating strange attractors. (Lorenz attractor, Rossler attractor,  Euler attractor, Aizawa attractor, Anishchenko attractor, Bouali attractor, Hadley attractor, Coullet attractor, Rayleigh attractor, Hoover attractor). This program will draw the curve of the choosen attractor by using Gnuplot.
